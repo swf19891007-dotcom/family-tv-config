@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-12-22",
+  "groups": [
+    [
+      "https://fastly.jsdelivr.net/gh/swf19891007-dotcom/family-tv-config@main/custom.m3u",
+      "https://gcore.jsdelivr.net/gh/swf19891007-dotcom/family-tv-config@main/custom.m3u",
+      "https://cdn.jsdelivr.net/gh/swf19891007-dotcom/family-tv-config@main/custom.m3u",
+      "https://raw.githubusercontent.com/swf19891007-dotcom/family-tv-config/main/custom.m3u"
+    ],
+    [
+      "https://fastly.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+      "https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+      "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/ipv4/result.m3u",
+      "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u"
+    ],
+    [
+      "https://fastly.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+      "https://gcore.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+      "https://cdn.jsdelivr.net/gh/suxuang/myIPTV@main/ipv4.m3u",
+      "https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u"
+    ],
+    [
+      "https://fastly.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "https://gcore.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
+      "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+    ]
+  ]
+}
